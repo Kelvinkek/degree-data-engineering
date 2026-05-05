@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Reports / documents (not for public repo)
+*.docx
+*.doc
+*.pdf
+
+# Datasets / streaming output
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.json
+
+# Model files
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.bin
+
+# Spark / Hadoop / Kafka local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+*.log
+
+# Local config / secrets
+.env
+config.yaml
